@@ -1,243 +1,104 @@
-<!DOCTYPE html>
-<html lang="es-AR">
+<!doctype html>
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0B1220">
-  <title>Política de privacidad | Aiker</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de Privacidad — Aiker</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="documento-legal"><nav class="nav"><a class="brand" href="index.html">aiker</a><a href="index.html#funciones">Funciones</a><a href="soporte.html">Soporte</a></nav>
+<div class="aviso"><strong>Documento en revisión.</strong> Versión preparada para uso interno y pruebas. Será revisada antes de la publicación definitiva.</div>
+<h1>Política de Privacidad de Aiker</h1>
+<p><strong>Versión 1.3 — 2 de diciembre de 2026</strong></p>
 
-<header>
-  <h1>Aiker</h1>
-  <p>Tus finanzas, en orden.</p>
-  <nav>
-    <a href="index.html">Inicio</a>
-  </nav>
-</header>
+<h2>1. Introducción y responsable</h2>
+<p>Aiker es una aplicación de finanzas personales y administración de pequeños negocios y proyectos, desarrollada por <strong>Leonardo Gabriel Ferreyra</strong> (en adelante, el “Responsable”), desarrollador independiente.</p>
+<p>Correo de privacidad y soporte: <a href="mailto:ferreyradigital@gmail.com">ferreyradigital@gmail.com</a></p>
+<p>Esta Política describe cómo se tratan los datos personales de los usuarios de la aplicación, de conformidad con la Ley 25.326 de Protección de los Datos Personales de la República Argentina, su decreto reglamentario y las disposiciones de la Agencia de Acceso a la Información Pública (AAIP).</p>
 
-<main>
-  <section class="legal">
+<h2>2. Objetivo</h2>
+<p>Establecer los criterios para la recolección, almacenamiento, uso y eliminación de los datos personales tratados a través de Aiker, informar las finalidades del tratamiento, los derechos de los titulares y los canales para ejercerlos.</p>
 
-    <h1>Política de privacidad</h1>
-    <p>Última actualización: 2 de diciembre de 2026.</p>
+<h2>3. Alcance</h2>
+<p>Esta política aplica a todos los datos personales que el Responsable trata en relación con el uso de la aplicación Aiker. No aplica a sitios o servicios de terceros a los que el usuario pueda acceder mediante enlaces externos.</p>
 
-    <p>
-      Aiker es una aplicación destinada a la organización
-      de las finanzas personales y de actividades
-      económicas. Esta política explica cómo se recopila,
-      utiliza, almacena y protege la información de
-      sus usuarios.
-    </p>
+<h2>4. Definiciones</h2>
+<ul>
+<li><strong>Datos personales:</strong> cualquier información relativa a personas físicas identificadas o identificables.</li>
+<li><strong>Titular:</strong> la persona física a quien corresponden los datos.</li>
+<li><strong>Tratamiento:</strong> cualquier operación sobre datos personales (recolección, almacenamiento, uso, modificación, eliminación, etc.).</li>
+<li><strong>Responsable:</strong> Leonardo Gabriel Ferreyra, quien decide sobre el tratamiento.</li>
+<li><strong>Encargado:</strong> quien trata datos por cuenta del Responsable (en este caso, principalmente Google a través de Firebase).</li>
+</ul>
 
-    <h2>1. Información que recopilamos</h2>
+<h2>5. Principios</h2>
+<p>El tratamiento se rige por los principios de legalidad, finalidad, consentimiento, calidad de los datos, seguridad y confidencialidad previstos en la Ley 25.326.</p>
 
-    <p>Según las funciones utilizadas, Aiker puede tratar:</p>
+<h2>6. Datos que se recopilan</h2>
+<h3>6.1 Datos de cuenta</h3>
+<ul>
+<li>Correo electrónico.</li>
+<li>Identificador único de usuario (UID) generado por Firebase Authentication. Si elegís ingresar con Google, Firebase Authentication procesa la identidad asociada a esa cuenta; Aiker no solicita tu contraseña de Google.</li>
+</ul>
+<h3>6.2 Datos financieros y de proyectos ingresados por el usuario</h3>
+<ul>
+<li>Ingresos, gastos, cuotas, pagos programados, categorías, ahorros, metas, aportes, retiros y transferencias internas.</li>
+<li>Nombres identificatorios de tarjetas y, opcionalmente, marca y últimos cuatro dígitos, para facilitar su identificación al escanear tickets. Estos campos forman parte de los datos de la cuenta y pueden incluirse en respaldos. No se solicitan números completos ni códigos de seguridad.</li>
+<li>Ventas, productos, clientes, proveedores, costos fijos.</li>
+<li>Identidad del negocio (nombre, eslogan, misión, visión) y bloques del Modelo Canvas.</li>
+<li>Preferencias: nombre visible, moneda, configuración de alertas y fechas de última alerta mostrada. El idioma de interfaz se guarda localmente en el dispositivo.</li>
+</ul>
+<p>No se recopilan números completos de tarjetas, códigos de seguridad (CVV), datos biométricos ni ubicación precisa del dispositivo.</p>
 
-    <ul>
-      <li>Nombre y dirección de correo electrónico.</li>
-      <li>Información necesaria para identificar y autenticar la cuenta.</li>
-      <li>Ingresos, gastos, cuotas y pagos programados.</li>
-      <li>Información sobre tarjetas registrada por el usuario.</li>
-      <li>Ahorros y objetivos financieros.</li>
-      <li>Información de proyectos, productos, clientes y ventas.</li>
-      <li>Preferencias y configuraciones de la aplicación.</li>
-      <li>Información obtenida mediante el escaneo de comprobantes.</li>
-    </ul>
+<h3>6.3 Cámara y biometría</h3><p>La cámara se solicita al activar el escáner. La imagen se mantiene temporalmente en memoria, no se guarda en galería ni se envía a Firebase por el escáner actual. Al cerrar o pasar a segundo plano se descarta. El APK Android utiliza Google ML Kit con modelo latino integrado para reconocer texto en el dispositivo. La imagen y el texto reconocido no se envían a Firebase ni se guardan por el escáner; se descartan al cerrar o repetir. Los datos interpretados se presentan como sugerencias editables. Solo los campos que el usuario confirma al guardar un gasto pasan al registro financiero de su cuenta; la imagen y el texto OCR original no forman parte de ese registro. Los tickets pueden contener datos personales: evitá capturar información innecesaria. La biometría opcional utiliza la verificación de Android para proteger la sesión; Aiker no recibe ni guarda plantillas de huellas. La preferencia de protección se guarda localmente por cuenta. Podés desactivarla en Configuración y revocar el permiso de cámara desde Android.</p><p>Las imágenes de identidad de proyectos son distintas de las capturas de tickets: pueden formar parte de los datos de proyecto guardados en la nube.</p><h2>7. Finalidades del tratamiento</h2>
+<ul>
+<li>Permitir el acceso autenticado a la cuenta.</li>
+<li>Almacenar y mostrar la información que el usuario ingresa.</li>
+<li>Calcular resúmenes, saldos y generar alertas dentro de la aplicación.</li>
+<li>Permitir la exportación y restauración de respaldos a solicitud del usuario.</li>
+<li>Atender consultas de soporte relacionadas con la cuenta.</li>
+</ul>
 
-    <h2>2. Uso de la información</h2>
+<h2>8. Base legal</h2>
+<p>El tratamiento se basa en el consentimiento del usuario al crear la cuenta y utilizar la aplicación, y en la ejecución del servicio solicitado por el titular.</p>
 
-    <p>La información se utiliza para:</p>
+<h2>9. Almacenamiento y encargados</h2>
+<p>Los datos se almacenan en Firebase (Authentication y Cloud Firestore) de Google LLC. Las reglas de seguridad limitan el acceso de cada usuario a su documento y subcolecciones autorizadas (<code>usuarios/{uid}</code>).</p>
+<p>Firebase puede almacenar datos en servidores ubicados fuera de Argentina. Se aplican las medidas de seguridad y cláusulas contractuales de Google.</p>
 
-    <ul>
-      <li>Crear y administrar cuentas de usuario.</li>
-      <li>Registrar y organizar información financiera.</li>
-      <li>Realizar cálculos, resúmenes y simulaciones.</li>
-      <li>Gestionar ahorros y actividades económicas.</li>
-      <li>Facilitar el registro de gastos mediante el escáner.</li>
-      <li>Proteger las cuentas y prestar soporte.</li>
-      <li>Mantener y mejorar el funcionamiento de la aplicación.</li>
-    </ul>
+<h2>10. Compartición de datos</h2>
+<p>No se venden ni se comparten datos personales con terceros con fines comerciales o publicitarios. Para prestar el servicio se utilizan proveedores técnicos (Firebase/Google). Cuando el usuario decide guardar o compartir un respaldo, puede elegir un destino o aplicación externa; el tratamiento posterior depende de ese destino. En Android, compartir genera una copia temporal en la caché privada; el código intenta retirar copias de más de 24 horas al preparar otro archivo, sin garantizar borrado inmediato.</p>
 
-    <h2>3. Almacenamiento de datos</h2>
+<h2>11. Derechos del titular</h2>
+<p>De acuerdo con la Ley 25.326, el titular puede:</p>
+<ul>
+<li>Acceder a sus datos.</li>
+<li>Rectificarlos o actualizarlos.</li>
+<li>Solicitar el borrado de sus datos y conservar su cuenta (desde Configuración → Borrar mis datos).</li>
+<li>Solicitar la eliminación de su cuenta y de los datos asociados (desde Configuración → Eliminar cuenta, o por correo).</li>
+<li>Oponerse o limitar determinados tratamientos cuando corresponda.</li>
+</ul>
+<p>Para ejercer estos derechos: <a href="mailto:ferreyradigital@gmail.com">ferreyradigital@gmail.com</a></p>
 
-    <p>
-      Aiker utiliza servicios de Firebase, proporcionados
-      por Google, para la autenticación de usuarios y
-      el almacenamiento de información en la nube.
-    </p>
+<h2>12. Retención y eliminación</h2>
+<p>Los datos se conservan mientras la cuenta esté activa. El usuario puede solicitar desde Configuración → Borrar mis datos la eliminación de sus registros y preferencias de Aiker conservando su cuenta de acceso. También puede eliminar la cuenta: en ese caso se borra el usuario de Firebase Authentication y los registros correspondientes en Firestore, incluidas las subcolecciones registradas, sujeto a que la operación se complete correctamente. El borrado requiere verificar la identidad y conexión al servicio; puede tardar o fallar parcialmente. Si no se completa, contactá a soporte. También podés solicitar la eliminación sin instalar la aplicación mediante el sitio oficial: <a href="https://leoferr77.github.io/aiker-web/eliminar-cuenta.html">eliminación de cuenta</a>. No envíes contraseñas. El plazo operativo y la retención de registros técnicos o exigidos por ley están pendientes de validación antes del lanzamiento. El borrado de la cuenta no elimina automáticamente los respaldos descargados o compartidos. Estos pueden contener información financiera y de terceros; deben protegerse y eliminarse cuando ya no sean necesarios.</p>
 
-    <p>
-      Determinadas preferencias y configuraciones pueden
-      almacenarse en el dispositivo del usuario.
-    </p>
+<h2>13. Seguridad</h2>
+<p>Se aplican medidas técnicas razonables: autenticación obligatoria, reglas de Firestore que aíslan los datos por usuario y transmisión cifrada (HTTPS). Ningún sistema es completamente seguro; el usuario también es responsable de proteger su contraseña y el acceso a su dispositivo.</p>
 
-    <h2>4. Inicio de sesión</h2>
+<h2>14. Menores de edad</h2>
+<p>Aiker no está dirigida a menores de 18 años. No se recopilan datos de menores de forma intencional. Si se detecta que un menor ha proporcionado datos, se procederá a su eliminación.</p>
 
-    <p>
-      Aiker utiliza servicios de autenticación para
-      permitir el acceso a las cuentas. Cuando el usuario
-      elige iniciar sesión con Google, se utiliza la
-      información necesaria para identificar su cuenta
-      y gestionar el acceso.
-    </p>
+<h2>15. Modelo comercial</h2>
+<p>La aplicación es gratuita. Al momento del lanzamiento no incluye publicidad ni suscripciones de pago. Si en el futuro se incorpora monetización, esta política se actualizará previamente y se informará a los usuarios.</p>
 
-    <h2>5. Cámara y escaneo de comprobantes</h2>
+<h2>16. Cambios en la política</h2>
+<p>Esta política puede actualizarse. La versión vigente estará disponible dentro de la aplicación y en el sitio oficial. Se informarán los cambios relevantes y se solicitará consentimiento cuando corresponda.</p>
 
-    <p>
-      Aiker puede solicitar permiso para utilizar la
-      cámara del dispositivo con el propósito de
-      escanear tickets, facturas y otros comprobantes.
-    </p>
+<h2>17. Contacto y autoridad de control</h2>
+<p>Consultas sobre privacidad: <a href="mailto:ferreyradigital@gmail.com">ferreyradigital@gmail.com</a></p>
+<p>La autoridad de control en Argentina es la Agencia de Acceso a la Información Pública (AAIP).</p>
 
-    <p>
-      La función de reconocimiento de texto utiliza
-      tecnología de Google ML Kit para facilitar la
-      extracción de información de los comprobantes.
-      El usuario puede revisar los datos reconocidos
-      antes de incorporarlos a sus registros.
-    </p>
-
-    <p>
-      El permiso de cámara puede administrarse desde
-      la configuración del dispositivo.
-    </p>
-
-    <h2>6. Información financiera</h2>
-
-    <p>
-      Aiker es una herramienta de organización y
-      planificación financiera. No es una entidad
-      bancaria ni presta servicios de intermediación
-      financiera.
-    </p>
-
-    <p>
-      Los cálculos y las simulaciones se basan en la
-      información registrada por el usuario y no
-      constituyen asesoramiento financiero profesional.
-    </p>
-
-    <h2>7. Servicios de terceros</h2>
-
-    <p>
-      Aiker utiliza servicios tecnológicos de Google
-      para funciones de autenticación, almacenamiento
-      y reconocimiento de texto.
-    </p>
-
-    <p>
-      Estos servicios pueden tratar información necesaria
-      para proporcionar sus funciones, de acuerdo con
-      sus propias políticas de privacidad.
-    </p>
-
-    <ul>
-      <li>
-        <a href="https://policies.google.com/privacy">
-          Política de privacidad de Google
-        </a>
-      </li>
-      <li>
-        <a href="https://firebase.google.com/support/privacy">
-          Privacidad y seguridad de Firebase
-        </a>
-      </li>
-    </ul>
-
-    <h2>8. Publicidad y comercialización de datos</h2>
-
-    <p>
-      Aiker no está destinada a la venta de información
-      personal o financiera de sus usuarios.
-      Su versión inicial está prevista sin publicidad.
-    </p>
-
-    <h2>9. Seguridad de la información</h2>
-
-    <p>
-      Aiker utiliza mecanismos de autenticación y
-      controles de acceso destinados a proteger la
-      información de cada cuenta.
-    </p>
-
-    <p>
-      Ningún sistema informático puede garantizar
-      una seguridad absoluta. Se recomienda proteger
-      las credenciales de acceso y mantener actualizado
-      el dispositivo.
-    </p>
-
-    <h2>10. Conservación y eliminación de datos</h2>
-
-    <p>
-      La información se conserva durante el tiempo
-      necesario para proporcionar las funciones de
-      la aplicación y atender las obligaciones legales
-      que correspondan.
-    </p>
-
-    <p>
-      El usuario puede solicitar la eliminación de su
-      cuenta y de los datos asociados mediante el correo
-      electrónico oficial de contacto.
-    </p>
-
-    <p>
-      Las solicitudes serán atendidas previa verificación
-      de la titularidad de la cuenta.
-    </p>
-
-    <h2>11. Derechos de los usuarios</h2>
-
-    <p>
-      Los usuarios pueden solicitar el acceso,
-      la actualización, la rectificación y la
-      eliminación de sus datos personales, conforme
-      a la legislación aplicable, incluida la Ley
-      25.326 de Protección de los Datos Personales
-      de la República Argentina, cuando corresponda.
-    </p>
-
-    <h2>12. Privacidad de menores</h2>
-
-    <p>
-      Aiker está orientada a la organización financiera
-      personal y no está diseñada específicamente
-      para niños.
-    </p>
-
-    <h2>13. Cambios en esta política</h2>
-
-    <p>
-      Esta política podrá actualizarse cuando se
-      incorporen nuevas funciones, se modifiquen
-      los servicios utilizados o cambien los
-      requisitos legales aplicables.
-    </p>
-
-    <h2>14. Contacto</h2>
-
-    <p>
-      Para consultas, solicitudes relacionadas con
-      la privacidad, protección de datos o eliminación
-      de cuentas, podés comunicarte mediante:
-    </p>
-
-    <p>
-      <a href="mailto:ferreyradigital@gmail.com">
-        ferreyradigital@gmail.com
-      </a>
-    </p>
-
-  </section>
-</main>
-
-<footer>
-  <p>© 2026 Aiker. Todos los derechos reservados.</p>
-  <a href="index.html">Volver al inicio</a>
-</footer>
-
-</body>
+<p class="legal-pie"><em>Documento en revisión. Versión 1.3 — 2 de diciembre de 2026.</em></p>
+<footer><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a> · <a href="soporte.html">Soporte</a> · <a href="eliminar-cuenta.html">Eliminar cuenta</a></footer></body>
 </html>

@@ -1,0 +1,15 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0 auto;max-width:1040px;padding:20px;background:#f3f6f9;color:#1f2933;font:16px/1.65 system-ui,sans-serif}a{color:#075985}h1,h2,h3{line-height:1.25}h1{font-size:clamp(2rem,6vw,3.5rem)}.nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px 0 24px}.nav a{text-decoration:none}.brand{font-size:1.7rem;font-weight:800;margin-right:auto}.hero,article,main:not(:has(.hero)){background:white;border:1px solid #dbe3ec;border-radius:18px;padding:clamp(20px,4vw,42px)}.eyebrow{font-size:.8rem;letter-spacing:.12em;font-weight:700;color:#075985}.button{display:inline-block;background:#075985;color:white;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}footer{padding:30px 0;font-size:.9rem;overflow-wrap:anywhere}a:focus-visible{outline:3px solid #0b6e99;outline-offset:4px}/* Documentos legales: alcance exclusivo, compartido con versiones externas. */
+body.documento-legal { margin: 24px auto; max-width: 800px; padding: 0 18px; background: #f8fafc; font-family: Arial, sans-serif; }
+.documento-legal { font-size: 0.9375rem; line-height: 1.6; color: #1e293b; overflow-wrap: anywhere; }
+.documento-legal h1 { font-size: 1.25rem; line-height: 1.3; color: #0b1220; margin: 16px 0 10px; }
+.documento-legal h2 { font-size: 1.0625rem; line-height: 1.4; color: #0b1220; margin: 22px 0 8px; border-bottom: 1px solid #e2e8f0; padding-bottom: 5px; }
+.documento-legal h3 { font-size: 0.9375rem; line-height: 1.4; color: #0b1220; margin: 16px 0 6px; }
+.documento-legal p, .documento-legal li { font-size: inherit; line-height: inherit; }
+.documento-legal p { margin: 0 0 10px; }
+.documento-legal ul { padding-left: 22px; margin: 8px 0 12px; }
+.documento-legal li { margin-bottom: 4px; }
+.documento-legal a { color: #075985; text-decoration: underline; }
+.documento-legal .aviso { background: #fef3c7; border: 1px solid #f59e0b; padding: 12px; border-radius: 8px; margin-bottom: 16px; }
+.documento-legal .legal-pie { margin-top: 28px; color: #475569; font-size: 0.875rem; }
+#pantallaPolitica, #pantallaTerminos { z-index: 12000; }
+#contenidoPolitica, #contenidoTerminos { padding: 12px 4px 20px; }
